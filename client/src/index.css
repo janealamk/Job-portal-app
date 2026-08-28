@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --color-ink: #0f1c2e;
+  --color-ink-soft: #1b2d4a;
+  --color-sage: #1f7a5c;
+  --color-sage-dark: #166348;
+  --color-mist: #f4f1ea;
+  --color-paper: #fffdf8;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background: #f4f1ea;
+  color: #0f1c2e;
+  font-family: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+}
+
+input,
+select,
+textarea,
+button {
+  font: inherit;
+}
